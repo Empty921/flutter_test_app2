@@ -56,7 +56,7 @@ class _MyHomePageState extends State<MyHomePage> {
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
-          if (_counter>10)
+          if (_counter>5)
             Text(
                               'Bro...BROOO STOOP',
                               style: Theme.of(context).textTheme.headlineMedium,
